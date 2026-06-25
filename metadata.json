@@ -1,0 +1,6 @@
+{
+  "name": "Giggl",
+  "description": "Tamil Nadu's interactive cultural event marketplace with a Sophisticated Dark design theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

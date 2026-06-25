@@ -1,0 +1,358 @@
+{
+  "districts": [
+    {
+      "id": "dist-1",
+      "name": "Coimbatore",
+      "slug": "coimbatore",
+      "lat": 11.0168,
+      "lon": 76.9558
+    },
+    {
+      "id": "dist-2",
+      "name": "Chennai",
+      "slug": "chennai",
+      "lat": 13.0827,
+      "lon": 80.2707
+    },
+    {
+      "id": "dist-3",
+      "name": "Madurai",
+      "slug": "madurai",
+      "lat": 9.9252,
+      "lon": 78.1198
+    },
+    {
+      "id": "dist-4",
+      "name": "Salem",
+      "slug": "salem",
+      "lat": 11.6643,
+      "lon": 78.146
+    },
+    {
+      "id": "dist-5",
+      "name": "Trichy",
+      "slug": "trichy",
+      "lat": 10.7905,
+      "lon": 78.7047
+    },
+    {
+      "id": "dist-6",
+      "name": "Tirunelveli",
+      "slug": "tirunelveli",
+      "lat": 8.7139,
+      "lon": 77.7567
+    },
+    {
+      "id": "dist-7",
+      "name": "Vellore",
+      "slug": "vellore",
+      "lat": 12.9165,
+      "lon": 79.1325
+    },
+    {
+      "id": "dist-8",
+      "name": "Thanjavur",
+      "slug": "thanjavur",
+      "lat": 10.787,
+      "lon": 79.1378
+    },
+    {
+      "id": "dist-9",
+      "name": "Kanyakumari",
+      "slug": "kanyakumari",
+      "lat": 8.0883,
+      "lon": 77.5385
+    },
+    {
+      "id": "dist-10",
+      "name": "Erode",
+      "slug": "erode",
+      "lat": 11.341,
+      "lon": 77.7172
+    }
+  ],
+  "serviceTypes": [
+    {
+      "id": "serv-1",
+      "name": "Catering",
+      "slug": "catering",
+      "iconName": "Utensils"
+    },
+    {
+      "id": "serv-2",
+      "name": "Decoration",
+      "slug": "decoration",
+      "iconName": "Sparkles"
+    },
+    {
+      "id": "serv-3",
+      "name": "Photography",
+      "slug": "photography",
+      "iconName": "Camera"
+    },
+    {
+      "id": "serv-4",
+      "name": "Music & DJ",
+      "slug": "music-dj",
+      "iconName": "Music"
+    },
+    {
+      "id": "serv-5",
+      "name": "Stage Venue",
+      "slug": "stage-venue",
+      "iconName": "Home"
+    },
+    {
+      "id": "serv-6",
+      "name": "Makeup Artist",
+      "slug": "makeup",
+      "iconName": "Brush"
+    }
+  ],
+  "shops": [
+    {
+      "id": "shop-1",
+      "sellerId": "seller-1",
+      "districtId": "dist-1",
+      "serviceTypeId": "serv-1",
+      "businessName": "Kovai Royal Feast",
+      "logoUrl": "https://images.unsplash.com/photo-1555244162-803834f70033?w=150&h=150&fit=crop",
+      "bannerUrl": "https://images.unsplash.com/photo-1555244162-803834f70033?w=800&h=400&fit=crop",
+      "description": "Premium South Indian vegetarian & non-vegetarian wedding feast with modern presentations.",
+      "address": "102, Avinashi Road, Coimbatore",
+      "frame": "diamond",
+      "status": "approved",
+      "streetX": 20,
+      "ratingAvg": 4.8,
+      "rentAmount": 5000,
+      "branches": [
+        "dist-1",
+        "dist-3"
+      ]
+    },
+    {
+      "id": "shop-2",
+      "sellerId": "seller-2",
+      "districtId": "dist-2",
+      "serviceTypeId": "serv-2",
+      "businessName": "Madras Floral Decorators",
+      "logoUrl": "https://images.unsplash.com/photo-1519225495810-7512c696505a?w=150&h=150&fit=crop",
+      "bannerUrl": "https://images.unsplash.com/photo-1519225495810-7512c696505a?w=800&h=400&fit=crop",
+      "description": "Royal stage decoration with imported roses, lilies, and elegant dynamic ceiling lights.",
+      "address": "45, G.N. Chetty Road, T.Nagar, Chennai",
+      "frame": "gold",
+      "status": "approved",
+      "streetX": 45,
+      "ratingAvg": 4.5,
+      "rentAmount": 3000,
+      "branches": [
+        "dist-2"
+      ]
+    },
+    {
+      "id": "shop-3",
+      "sellerId": "seller-3",
+      "districtId": "dist-1",
+      "serviceTypeId": "serv-3",
+      "businessName": "Kongu Wedding Pixels",
+      "logoUrl": "https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=150&h=150&fit=crop",
+      "bannerUrl": "https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=800&h=400&fit=crop",
+      "description": "Award-winning cinematic wedding filmmakers & candid photography specialists.",
+      "address": "52B, DB Road, RS Puram, Coimbatore",
+      "frame": "diamond",
+      "status": "approved",
+      "streetX": 70,
+      "ratingAvg": 4.9,
+      "rentAmount": 5000,
+      "branches": [
+        "dist-1",
+        "dist-2",
+        "dist-4"
+      ]
+    },
+    {
+      "id": "shop-4",
+      "sellerId": "seller-4",
+      "districtId": "dist-3",
+      "serviceTypeId": "serv-4",
+      "businessName": "Temple City Beats",
+      "logoUrl": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=150&h=150&fit=crop",
+      "bannerUrl": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&h=400&fit=crop",
+      "description": "Professional DJ with advanced laser lighting, fog screen, and heavy bass sound system.",
+      "address": "12, KK Nagar West Street, Madurai",
+      "frame": "silver",
+      "status": "approved",
+      "streetX": 30,
+      "ratingAvg": 4.2,
+      "rentAmount": 1500,
+      "branches": [
+        "dist-3"
+      ]
+    },
+    {
+      "id": "shop-5",
+      "sellerId": "seller-5",
+      "districtId": "dist-1",
+      "serviceTypeId": "serv-2",
+      "businessName": "Coimbatore Dream Stages",
+      "logoUrl": "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=150&h=150&fit=crop",
+      "bannerUrl": "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=800&h=400&fit=crop",
+      "description": "Beautiful theme decoration for engagement, puberty, and wedding receptions.",
+      "address": "24, Pollachi Main Road, Coimbatore",
+      "frame": "gold",
+      "status": "approved",
+      "streetX": 85,
+      "ratingAvg": 4.4,
+      "rentAmount": 3000,
+      "branches": [
+        "dist-1"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "id": "pkg-1",
+      "shopId": "shop-1",
+      "name": "Royal Banquet Package",
+      "price": 125000,
+      "unit": "per 100 guests",
+      "description": "Includes 24 items South Indian feast with traditional welcome drinks and desserts."
+    },
+    {
+      "id": "pkg-2",
+      "shopId": "shop-1",
+      "name": "Premium Buffet Combo",
+      "price": 200000,
+      "unit": "per 150 guests",
+      "description": "Vegetarian and Non-vegetarian items with live dosa, chat counters, and desserts."
+    },
+    {
+      "id": "pkg-3",
+      "shopId": "shop-2",
+      "name": "Golden Lily Theme",
+      "price": 75000,
+      "unit": "fixed",
+      "description": "Stage backdrop decoration with original white lilies, ceiling floral chandeliers, and entry arch."
+    },
+    {
+      "id": "pkg-4",
+      "shopId": "shop-3",
+      "name": "Cinematic Film + Candid Combo",
+      "price": 150000,
+      "unit": "event day",
+      "description": "Full coverage of 2 sessions, 1 candid photographer, 1 traditional photographer, cinematic teaser video, and custom physical album."
+    }
+  ],
+  "media": [
+    {
+      "id": "med-1",
+      "shopId": "shop-1",
+      "type": "photo",
+      "url": "https://images.unsplash.com/photo-1555244162-803834f70033?w=600",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1555244162-803834f70033?w=200",
+      "likes": 142,
+      "views": 920
+    },
+    {
+      "id": "med-2",
+      "shopId": "shop-1",
+      "type": "photo",
+      "url": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200",
+      "likes": 89,
+      "views": 610
+    },
+    {
+      "id": "med-3",
+      "shopId": "shop-1",
+      "type": "video",
+      "url": "https://assets.mixkit.co/videos/preview/mixkit-chef-preparing-a-salad-41618-large.mp4",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?w=200",
+      "likes": 210,
+      "views": 1800
+    },
+    {
+      "id": "med-4",
+      "shopId": "shop-1",
+      "type": "reel",
+      "url": "https://assets.mixkit.co/videos/preview/mixkit-tasty-freshly-made-biryani-rice-41589-large.mp4",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=200",
+      "likes": 322,
+      "views": 3400
+    },
+    {
+      "id": "med-4b",
+      "shopId": "shop-1",
+      "type": "reel",
+      "url": "https://assets.mixkit.co/videos/preview/mixkit-pouring-chocolate-sauce-on-cake-41595-large.mp4",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=200",
+      "likes": 450,
+      "views": 4200
+    },
+    {
+      "id": "med-5",
+      "shopId": "shop-2",
+      "type": "photo",
+      "url": "https://images.unsplash.com/photo-1519225495810-7512c696505a?w=600",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1519225495810-7512c696505a?w=200",
+      "likes": 98,
+      "views": 540
+    },
+    {
+      "id": "med-6",
+      "shopId": "shop-2",
+      "type": "photo",
+      "url": "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=600",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=200",
+      "likes": 74,
+      "views": 420
+    },
+    {
+      "id": "med-7",
+      "shopId": "shop-2",
+      "type": "video",
+      "url": "https://assets.mixkit.co/videos/preview/mixkit-decorating-a-wedding-table-with-flowers-40243-large.mp4",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=200",
+      "likes": 112,
+      "views": 1100
+    },
+    {
+      "id": "med-8",
+      "shopId": "shop-2",
+      "type": "reel",
+      "url": "https://assets.mixkit.co/videos/preview/mixkit-bride-and-groom-walking-at-wedding-hall-40244-large.mp4",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1519741497674-611481863552?w=200",
+      "likes": 189,
+      "views": 2300
+    },
+    {
+      "id": "med-9",
+      "shopId": "shop-3",
+      "type": "photo",
+      "url": "https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=600",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=200",
+      "likes": 310,
+      "views": 2400
+    },
+    {
+      "id": "med-10",
+      "shopId": "shop-3",
+      "type": "video",
+      "url": "https://assets.mixkit.co/videos/preview/mixkit-photographer-taking-photos-of-a-happy-couple-in-a-forest-42551-large.mp4",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=200",
+      "likes": 154,
+      "views": 1900
+    },
+    {
+      "id": "med-11",
+      "shopId": "shop-3",
+      "type": "reel",
+      "url": "https://assets.mixkit.co/videos/preview/mixkit-slow-motion-of-a-happy-bride-running-42550-large.mp4",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=200",
+      "likes": 512,
+      "views": 6500
+    }
+  ],
+  "bookings": [],
+  "payments": []
+}
